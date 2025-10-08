@@ -1,0 +1,221 @@
+
+/*padrao de computador*/
+@media(max-width:4096px){
+    .s1{
+        background-image: url(../imagem/capa2.png);
+        width: 100%;
+        height: 800px;
+        background-size: cover;
+    }
+    nav li{
+        display: inline-block;
+    }
+    .rael{
+        font-size: 40px;
+        color: white;
+
+    }
+    .s2 div{
+        margin-top: 20px;
+    }
+    .im1{
+        background-image: url(../imagem/mercedes-amg-c-63-s-e-performance-f1-edition-1s.jpg);
+        
+        height: 250px;
+        background-size: cover;
+        border: 10px solid white;
+
+    }
+    .im2{
+        background-image: url(../imagem/bmw-x3-20-xdrive-2024.webp);
+        
+        height: 250px;
+        background-size: cover;
+        border: 10px solid white;
+    }
+    .im3{
+        background-image: url(../imagem/ramrev2025.jpg);
+        
+        height: 250px;
+        background-size: cover;
+        border: 10px solid white;
+
+    }
+    .hh1{
+        padding-top: 155px;
+        color: red;
+        font-size: 20px;
+    }
+    .carro{
+        font-size: 30px;
+        color: red;
+
+    }
+    
+    .n{
+        font-size: 25px;
+        padding-top: 20px;
+    }
+    .na{
+        font-size: 20px;
+    }
+    .s3{
+        background-color: rgba(168, 168, 168, 0.634);
+        margin-top: 20px;
+    }
+    .s3 div img{
+        width: 50%;
+        height: 300px;
+        margin-top: 30px;
+        border-radius: 10px;
+    }
+   .t{
+     color: brown;
+     margin-top: 10px;
+   }
+   .v{
+     color: brown;
+     margin-top: 10px;
+   }
+   .f{
+     color: brown;
+     margin-top: 10px;
+   }
+   .s4{
+    margin-top: 20px;
+   }
+
+   .s4 img{
+     width: 60%;
+     height: 350px;
+     margin-top: 20px;
+   }
+
+   .vender{
+    width: 20%;
+    height: 50px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+   }
+   .s5{
+    background-color: rgba(25, 63, 25, 0.66);
+    margin-top: 20px;
+   }
+   .s5 img{
+    margin-top: 10px;
+   }
+   .s6 img{
+    height: 180px;
+    
+    margin-top: 20px;
+    border: solid white;
+    border-radius: 100px;
+   }
+
+   
+
+   .formu{
+    background-color: rgba(128, 128, 128, 0.588);
+   
+    height: 420px;
+    margin-left: 10%;
+    margin-top: 30px;
+   }
+   .inp1{
+    width: 300px;
+    height: 40px;
+    border: solid rgba(128, 128, 128, 0.588);
+    margin-top: 30px;
+   }
+   .tex1{
+    width: 300px;
+    height: 80px;
+    border: solid rgba(128, 128, 128, 0.588);
+    margin-top: 15px;
+
+   }
+   .bb1{
+    width: 150px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128, 0.588);
+    font-size: 15px;
+    color: white;
+    margin-top: 10px;
+   }
+   .cada{
+    font-size: 20px;
+    font-weight:900;
+
+   }
+   .pre{
+    font-size: 15px;
+    font-weight:900;
+    margin-top: 5px;
+
+
+   }
+   .menu{
+    background-color:rgba(128, 128, 128, 0.588) ;
+    width: 600px;
+    margin-left: 10%;
+    height: 30px;
+    margin-top: 20px;
+
+   }
+   .menu li{
+    margin-left: 15px;
+    font-size: 20px;
+    color: white;
+   }
+
+}
+
+
+/*padrao de tablet*/
+@media(max-width:768px){
+    
+    
+   
+
+}
+
+
+/*padrao de celular*/
+@media(max-width:576px){
+   
+    nav li{
+        display: block;
+        background-color: gray;
+        width: 80%;
+        margin-top: 20px;
+        
+    }
+    nav{
+       
+    }
+    .menu{
+         height: 300px;
+         background-color: rgba(128, 128, 128, 0);
+
+    }
+    
+    .s1{
+        height: 1000px;
+    }
+    .im1{
+        margin-left: 0;
+        height: 200px;
+    }
+    .im2{
+        margin-left: 0;
+        height: 200px;
+    }
+    .im3{
+        margin-left: 0;
+        height: 200px;
+    }
+}
